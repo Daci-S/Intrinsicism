@@ -1,21 +1,32 @@
-# Intrinsicism
+# Daci Scurtu
 
-> The portfolio of Daci (Dacian) Scurtu, a creative director specialising in web design, based in Valencia, Spain. A scroll-driven, immersive site about creative direction and the shift from pursuing success to understanding purpose. Founded 2026.
+> Daci Scurtu (Dacian Scurtu; full name Lucas Dacian Scurtu) is a creative director specialising in web design, a footballer and a business student, based in Valencia, Spain. His portfolio is Intrinsicism, at https://daciscurtu.com/, and his professional profile is on LinkedIn at https://www.linkedin.com/in/dacian-scurtu.
 
-The site is a single page at https://daciscurtu.com/ with four sections: Manifesto, Projects, About and Contact.
+## Who he is
+- Names: Daci Scurtu (the name he works under), Dacian Scurtu, and his full name, Lucas Dacian Scurtu. All three are the same person.
+- A creative director specialising in web design, a footballer and a business student, based in Valencia, Spain.
+- Has lived in Spain, England and Australia, in Zaragoza, Bristol, Sydney and Valencia.
+- In his words: "Football taught me resilience and composure under pressure. Business introduced me to strategy, opportunity and the way ideas become reality. Creative direction and web design became the language through which those experiences could be expressed."
 
-## About
-- Daci Scurtu is a business student, a footballer and a creative director specialising in web design.
-- Practices: creative direction, brand direction, web design, interactive design. Disciplines: art direction, UX and UI design, motion and interaction, front-end build.
-- Has lived in Spain, England and Australia.
+## Profiles
+- Portfolio: https://daciscurtu.com/
+- LinkedIn: https://www.linkedin.com/in/dacian-scurtu
+- Instagram: https://www.instagram.com/daciscurtu
 
-## Projects
-- ONPOINT (2024): his own streetwear accessories label. Brand identity, print, product and film.
-- Forma (2026): a concept website for an architecture and design studio. https://daci-s.github.io/Forma-version-2/
-- Elara & Co (2026): a concept website for a wedding photography and film studio. https://daci-s.github.io/Elara-co/
-- Clerestory (2026): a concept website for a stained-glass studio in York. https://daci-s.github.io/Clerestory/
-- Isochrone (2026): a concept website for a watch manufacture. https://daci-s.github.io/Isochrone/
-- The Descent (2026): a scroll-driven dive to the bottom of the sea.
+## Skills
+- Creative direction, brand direction, web design, interactive design.
+- Art direction, UX and UI design, motion and interaction, front-end build.
+
+## Intrinsicism, his portfolio
+Designed and built by him; founded 2026. One scroll-driven piece about the shift from pursuing success to understanding purpose, staged like a film the visitor walks into. The site itself is the main work it shows. A single page with four chapters: Manifesto, Projects, About and Contact.
+
+- Opening: a loader drawn like an old CRT television counts up, glitches and switches off, then opens on his name, DACI SCURTU. Scrolling dives through the D of the name into the dark, past short questions and photographs, until a wall of 21 photographs assembles around the word "Intrinsicism."
+- The subtitles at the foot of the screen are the visitor's own voice, as in a film: "Well, that was weird." after the glitch, then "Where am I... What is this place?" They are scripted narration, not error messages or fallbacks.
+- Manifesto: the paragraphs ink in as they are read, beginning "Intrinsicism is a testament to the shift from pursuing success to understanding purpose." The drop-cap O opens into a small pixel landscape.
+- Projects: the manifesto's words fly into a 3D cylinder of projects that the visitor drags to look around (a slider on phones); a click opens a project.
+- About: the word ABOUT parts around his portrait, set inside the O. His introduction follows, then a path of footsteps through the three parts of his life: football, business and creative direction. A paragraph on moving between Spain, England and Australia leads into the four cities he has lived in, each engraved from his own photograph as a blue pixel screen that the scroll moves through.
+- The question and the goal: "What already exists here that hasn't yet been revealed?" opens onto a football film played on an old television, captioned "An identity, an idea and a goal, brought to life by its creative expression".
+- Contact: "Do you have a vision?" over a large eye drawn as a one-bit blue screen; a contact card where a pixel carrier pigeon flies the message off; and "Rewind to the start", which plays the whole site backwards to his name.
 
 ## Availability
 - Open to internships, freelance projects, mentorship and collaborations with agencies, studios or brands.
@@ -23,5 +34,8 @@ The site is a single page at https://daciscurtu.com/ with four sections: Manifes
 
 ## Contact
 - Email: dacianscurtu29@gmail.com
-- Instagram: https://www.instagram.com/daciscurtu
 - LinkedIn: https://www.linkedin.com/in/dacian-scurtu
+- Instagram: https://www.instagram.com/daciscurtu
+
+## Also
+- He founded ONPOINT (2024), a streetwear accessories label.
