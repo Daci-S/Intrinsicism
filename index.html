@@ -68,6 +68,7 @@
   
   <link rel="stylesheet" href="assets/css/mobile.css">
   <style>*{box-sizing:border-box;margin:0;padding:0}html,body{background:#fff;color:#0a0a0b}body{font-family:Inter,system-ui,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased}main{min-height:100vh}.skip-link{position:absolute;left:-9999px;top:0;background:#0a0a0b;color:#fff;padding:10px 16px;z-index:500;font-size:.85rem}.skip-link:focus{left:12px;top:12px}.nav{position:fixed;inset:0 0 auto;z-index:100;display:flex;justify-content:space-between;align-items:flex-start;padding:18px;visibility:hidden;opacity:0;pointer-events:none;transition:opacity .5s cubic-bezier(.22,1,.36,1),visibility 0s .5s}.nav__index{list-style:none;display:flex;gap:clamp(13px,2vw,30px);pointer-events:auto;margin-top:9px;margin-left:clamp(16px,2.7vw,37px)}.nav__index a{position:relative;font-family:Figtree,Archivo,system-ui,sans-serif;font-weight:700;font-size:.766rem;letter-spacing:.125em;text-transform:uppercase;text-decoration:none;color:#fff;opacity:1;text-shadow:0 1px 4px rgba(0,0,0,.34);cursor:pointer}.nav--chartone .nav__index .nav__ch,.nav--chartone .nav__index a:not(:has(.nav__ch)){color:#fff;text-shadow:0 0 1px rgba(0,0,0,.45),0 1px 5px rgba(0,0,0,.5)}.nav--chartone .nav__index .is-ink{color:#000!important;text-shadow:0 1px 5px rgba(255,255,255,.85)!important}.nav__index a:after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .34s cubic-bezier(.22,1,.36,1)}.nav__index a:hover:after,.nav__index a:focus-visible:after{transform:scaleX(1)}.nav.is-dark .nav__index a{color:#000;text-shadow:0 1px 5px rgba(255,255,255,.85)}.nav__index a.is-soon{opacity:.38;cursor:default}@media (max-width:720px){.nav__index{gap:11px;margin-top:4px}.nav__index a{font-size:.617rem;letter-spacing:.085em}}.nav.is-visible{visibility:visible;opacity:1;transition:opacity .5s cubic-bezier(.22,1,.36,1)}.nav--hold-i:not(.is-lit-i) .nav__ch{opacity:0}.nav--hold-p:not(.is-lit-p) .nav__logo use{opacity:0}.nav.is-lit-i .nav__ch{animation:tfi-dawn-ch .6s cubic-bezier(.22,1,.36,1) backwards;animation-delay:var(--d,0ms)}@keyframes tfi-dawn-ch{0%{opacity:0;color:#fff0;text-shadow:0 0 7px rgba(255,255,255,.85)}42%{opacity:1;text-shadow:0 0 10px rgba(255,255,255,.95)}}.nav.is-lit-p .nav__logo use{animation:tfi-dawn-petal .52s cubic-bezier(.22,1,.36,1) backwards;animation-delay:var(--d,0ms)}@keyframes tfi-dawn-petal{0%{opacity:0}to{opacity:1}}.nav__logo-link{position:relative;z-index:0}.nav__logo-link:before{content:"";position:absolute;inset:-14px;border-radius:50%;pointer-events:none;z-index:-1;background:radial-gradient(closest-side,#ffffff6b,#fff0);opacity:0}.nav.is-lit-p .nav__logo-link:before{animation:tfi-dawn-bloom .78s ease-out backwards;animation-delay:var(--d,0ms)}@keyframes tfi-dawn-bloom{0%{opacity:0}40%{opacity:1}to{opacity:0}}@media (prefers-reduced-motion:reduce){.nav--hold-i .nav__ch,.nav--hold-p .nav__logo use{opacity:1}}.nav__logo-link{pointer-events:auto;display:block}.nav__logo{display:block;height:118px;width:118px;fill:#fff;will-change:transform;animation:embspin 12s linear infinite}.nav.is-dark .nav__logo{fill:#000}.nav.is-dark .nav__sh{flood-color:#fff;flood-opacity:.9}.nav__logo use{transition:none}@keyframes embspin{to{transform:rotate(-360deg)}}@media (max-width:720px){.nav__logo{height:81px;width:81px}}@media (prefers-reduced-motion:reduce){.nav__logo{animation:none}}</style>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "0a63c3d6cbdb4d60aa5991d62d4a047e"}'></script>
 </head>
 <body>
   
@@ -357,7 +358,7 @@
         
         <div class="gate__ask">
 
-          <p class="gate__q" aria-label="What already exists here that hasn&rsquo;t yet been revealed?"><span class="gq gq--a" aria-hidden="true"><span class="gq-r"><span>What already</span></span><span class="gq-r gq-r--2"><span>exists here</span></span></span><span class="gq gq--b" aria-hidden="true"><span>that hasn&rsquo;t yet been <span class="bl">revealed?</span></span></span></p>
+          <p class="gate__q"><span class="sr-only">What already exists here that hasn&rsquo;t yet been revealed?</span><span class="gq gq--a" aria-hidden="true"><span class="gq-r"><span>What already</span></span><span class="gq-r gq-r--2"><span>exists here</span></span></span><span class="gq gq--b" aria-hidden="true"><span>that hasn&rsquo;t yet been <span class="bl">revealed?</span></span></span></p>
         </div>
         
         <h2 class="gate__title" aria-label="An identity, an idea and a goal, brought to life by its creative expression">
@@ -666,7 +667,6 @@
       </div>
       <div class="case__read-r">
         <div class="case__meta"></div>
-        <a class="case__live" target="_blank" rel="noopener">Visit live site &nearr;</a>
       </div>
     </div>
     <section class="case__id" aria-label="Brand identity"></section>
