@@ -48,6 +48,8 @@
   <link rel="icon" href="assets/meta/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="assets/meta/favicon-16.png" type="image/png" sizes="16x16">
 
+  <script>addEventListener("error",function(e){var r=e.target;r&&r.tagName==="IMG"&&/\.avif$/.test(r.src)&&(r.src=r.src.replace(/avif$/,"jpg"))},!0);</script>
+
   <script>(function(){location.protocol!=="file:"&&["archivoblack","archivo"].forEach(function(n){var o=document.createElement("link");o.rel="preload",o.as="font",o.type="font/woff2",o.crossOrigin="anonymous",o.href="assets/fonts/"+n+"-normal-latin.woff2",document.head.appendChild(o)})})();</script>
   <link rel="stylesheet" href="assets/css/fonts.css">
 
@@ -205,7 +207,7 @@
       <div class="mtp__pin">
         <div class="manifesto__grid">
           <figure class="mf-portrait" aria-hidden="true">
-            <span class="mf-ph__box"><img data-ground="map" data-lum="16x28:a999999988876556aa99999988866556aaa9999999866666aaaa999999966566baaaa99999966656baaaaa9999876635b9988887644655353322222222254433221122222224323221222222222211222211222221133333222222233211554401221225964256760122122654546677002222365666777732222224565888772221121366699887222123683149988821158999425a9998249aaaaa566aa99989aaaaaa888aaaaaaaaaaaaa97899999baaaaaaa98444566aa98a99999999976aaa9aaaa9a9aaaa9aa9999a999999999aaa8999999999aaaba99aaaa999a9aaa" data-lum-ar="0.5634" data-ground-clip="parent" data-ground-vis=".mf-portrait" src="assets/img/mf/h-cliff-walk.jpg" alt="" decoding="async"></span>
+            <span class="mf-ph__box"><img data-ground="map" data-lum="16x28:a999999988876556aa99999988866556aaa9999999866666aaaa999999966566baaaa99999966656baaaaa9999876635b9988887644655353322222222254433221122222224323221222222222211222211222221133333222222233211554401221225964256760122122654546677002222365666777732222224565888772221121366699887222123683149988821158999425a9998249aaaaa566aa99989aaaaaa888aaaaaaaaaaaaa97899999baaaaaaa98444566aa98a99999999976aaa9aaaa9a9aaaa9aa9999a999999999aaa8999999999aaaba99aaaa999a9aaa" data-lum-ar="0.5634" data-ground-clip="parent" data-ground-vis=".mf-portrait" data-lz="assets/img/mf/h-cliff-walk.jpg" alt="" decoding="async"></span>
           </figure>
 
           <div class="manifesto__statement">
@@ -252,7 +254,7 @@
             <div class="ab-spread__topo" data-topo="ink" aria-hidden="true"></div>
             <h2 class="ab-open__h ab-spread__h" aria-label="About"><span class="ab-g ab-g--l" aria-hidden="true">AB</span><span class="ab-g ab-g--o" aria-hidden="true">O</span><span class="ab-g ab-g--r" aria-hidden="true">UT</span></h2>
             <figure data-ground="map" data-lum="16x21:cccccccbbbbbbbbbccccbbaa999aaaaadddcabbbbbbbbbbb9998678889abcccc9888767556889abb89ab988756776678888877775677777777788776667877767778966667777666666777766787776666567655678666667656765345544454775676421113444377667653123554436666775312345565556666521156655433455552014666773334433101456666433443221244556633344443244333454445554333333334" data-lum-ar="0.75" class="ab-open__fig ab-spread__fig">
-              <div data-nosnippet><img src="assets/img/about/daci-benidorm-portrait.jpg" alt="Lucas Dacian (Daci) Scurtu on the balcony walk in Benidorm, Spain" width="1200" height="1600" decoding="async" loading="lazy"></div>
+              <div data-nosnippet><img src="assets/img/about/daci-benidorm-portrait.avif" alt="Lucas Dacian (Daci) Scurtu on the balcony walk in Benidorm, Spain" width="1200" height="1600" decoding="async" loading="lazy"></div>
             </figure>
             <p class="ab-open__p ab-spread__p ab-spread__p--l">Hey, my name is Dacian Scurtu &mdash; a <span class="ab-it">business student</span>, a <span class="ab-it">footballer</span>, and a <span class="ab-it">creative director</span> specialising in web design, brand and digital identity, currently based in Valencia, Spain.</p>
             
@@ -289,19 +291,19 @@
           <li class="ab-led__row" data-led>
             <span class="ab-led__no" aria-hidden="true">01</span>
             <h3 class="ab-led__w">Football</h3>
-            <figure data-ground="map" data-lum="16x9:222112123222222222221123444443233334433335444223233443333444312334444435444331132234223543433223233422333343334244555443345535443445554545444443" data-lum-ar="1.7778" class="ab-led__fig"><img class="ab-led__bw" src="assets/img/about/cmp-football-bw.jpg" width="1600" height="900" alt="Daci celebrating a goal with a teammate" decoding="async" loading="lazy"><img class="ab-led__col" src="assets/img/about/cmp-football.jpg" width="1600" height="900" alt="" aria-hidden="true" decoding="async" loading="lazy"></figure>
+            <figure data-ground="map" data-lum="16x9:222112123222222222221123444443233334433335444223233443333444312334444435444331132234223543433223233422333343334244555443345535443445554545444443" data-lum-ar="1.7778" class="ab-led__fig"><img class="ab-led__bw" src="assets/img/about/cmp-football-bw.avif" width="1600" height="900" alt="Daci celebrating a goal with a teammate" decoding="async" loading="lazy"><img class="ab-led__col" src="assets/img/about/cmp-football.avif" width="1600" height="900" alt="" aria-hidden="true" decoding="async" loading="lazy"></figure>
             <p class="ab-led__p">Football taught me resilience and composure under pressure.</p>
           </li>
           <li class="ab-led__row" data-led>
             <span class="ab-led__no" aria-hidden="true">02</span>
             <h3 class="ab-led__w">Business</h3>
-            <figure data-ground="map" data-lum="16x9:ffffffffffffffffffa67deffffffffffe5741459dfffffffa26744884786effff8238c842234bfffffc8334211223bfffffff92364324efffffffedfffeddfffffeeeeeeeeeeeef" data-lum-ar="1.7778" class="ab-led__fig"><img class="ab-led__bw" src="assets/img/about/cmp-business-bw.jpg" width="1600" height="900" alt="A leather belt from ONPOINT, the label Daci founded" decoding="async" loading="lazy"><img class="ab-led__col" src="assets/img/about/cmp-business.jpg" width="1600" height="900" alt="" aria-hidden="true" decoding="async" loading="lazy"></figure>
+            <figure data-ground="map" data-lum="16x9:ffffffffffffffffffa67deffffffffffe5741459dfffffffa26744884786effff8238c842234bfffffc8334211223bfffffff92364324efffffffedfffeddfffffeeeeeeeeeeeef" data-lum-ar="1.7778" class="ab-led__fig"><img class="ab-led__bw" src="assets/img/about/cmp-business-bw.avif" width="1600" height="900" alt="A leather belt from ONPOINT, the label Daci founded" decoding="async" loading="lazy"><img class="ab-led__col" src="assets/img/about/cmp-business.avif" width="1600" height="900" alt="" aria-hidden="true" decoding="async" loading="lazy"></figure>
             <p class="ab-led__p">Business introduced me to strategy, opportunity and the way ideas become reality.</p>
           </li>
           <li class="ab-led__row" data-led>
             <span class="ab-led__no" aria-hidden="true">03</span>
             <h3 class="ab-led__w">Creative<br>direction</h3>
-            <figure data-ground="map" data-lum="16x9:ffffffffffffffffffefffffefffffffffdcbdfecbbaaadffebeedfecfffffffffffffcddceedeffcba48b699979ac34879232696557ac33599acdefffffffcbffffffffffffffff" data-lum-ar="1.7778" class="ab-led__fig"><img class="ab-led__bw" src="assets/img/about/cmp-joejames-bw.jpg" width="1600" height="900" alt="The cover of the Joe James project: his handwritten name above a row of his record covers" decoding="async" loading="lazy"><img class="ab-led__col" src="assets/img/about/cmp-joejames.jpg" width="1600" height="900" alt="" aria-hidden="true" decoding="async" loading="lazy"></figure>
+            <figure data-ground="map" data-lum="16x9:ffffffffffffffffffefffffefffffffffdcbdfecbbaaadffebeedfecfffffffffffffcddceedeffcba48b699979ac34879232696557ac33599acdefffffffcbffffffffffffffff" data-lum-ar="1.7778" class="ab-led__fig"><img class="ab-led__bw" src="assets/img/about/cmp-joejames-bw.avif" width="1600" height="900" alt="The cover of the Joe James project: his handwritten name above a row of his record covers" decoding="async" loading="lazy"><img class="ab-led__col" src="assets/img/about/cmp-joejames.avif" width="1600" height="900" alt="" aria-hidden="true" decoding="async" loading="lazy"></figure>
             <p class="ab-led__p">Creative direction and web design became the language through which those experiences could be expressed.<span class="ab-led__disc"><span class="sr-only">Disciplines: </span>Art direction &middot; UX / UI design &middot; Web design &middot; Motion &amp; interaction &middot; Front-end build</span></p>
           </li>
         </ol>
